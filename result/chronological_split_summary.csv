@@ -1,0 +1,4 @@
+Split,Start date,End date,Issues,Delayed,Not delayed
+Training,2004-01-26,2012-02-07,28222,7281,20941
+Validation,2012-02-08,2014-02-16,22348,3804,18544
+Test,2014-02-17,2016-03-18,14177,2740,11437

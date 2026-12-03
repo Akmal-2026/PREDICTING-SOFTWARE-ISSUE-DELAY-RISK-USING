@@ -1,0 +1,25 @@
+Project,Prediction stage,Filename,Rows,Columns
+apache,creation,apache_creation.csv,6289,28
+duraspace,creation,duraspace_creation.csv,3676,28
+javanet,creation,javanet_creation.csv,16326,28
+jboss,creation,jboss_creation.csv,3526,28
+jira,creation,jira_creation.csv,4428,28
+moodle,creation,moodle_creation.csv,17004,28
+mulesoft,creation,mulesoft_creation.csv,8269,28
+wso2,creation,wso2_creation.csv,5229,28
+apache,due,apache_due.csv,6289,28
+duraspace,due,duraspace_due.csv,3676,28
+javanet,due,javanet_due.csv,16326,28
+jboss,due,jboss_due.csv,3526,28
+jira,due,jira_due.csv,4428,28
+moodle,due,moodle_due.csv,17004,28
+mulesoft,due,mulesoft_due.csv,8269,28
+wso2,due,wso2_due.csv,5229,28
+apache,discussion,apache_discussion.csv,6289,28
+duraspace,discussion,duraspace_discussion.csv,3676,28
+javanet,discussion,javanet_discussion.csv,16326,28
+jboss,discussion,jboss_discussion.csv,3526,28
+jira,discussion,jira_discussion.csv,4428,28
+moodle,discussion,moodle_discussion.csv,17004,28
+mulesoft,discussion,mulesoft_discussion.csv,8269,28
+wso2,discussion,wso2_discussion.csv,5229,28

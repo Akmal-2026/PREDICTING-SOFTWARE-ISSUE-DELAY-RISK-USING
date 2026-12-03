@@ -1,0 +1,25 @@
+Project,Stage,Rows,Unique issue keys,Missing labels,Issue keys aligned
+apache,creation,6289,6289,0,True
+apache,due,6289,6289,0,True
+apache,discussion,6289,6289,0,True
+duraspace,creation,3676,3676,0,True
+duraspace,due,3676,3676,0,True
+duraspace,discussion,3676,3676,0,True
+javanet,creation,16326,16326,0,True
+javanet,due,16326,16326,0,True
+javanet,discussion,16326,16326,0,True
+jboss,creation,3526,3526,0,True
+jboss,due,3526,3526,0,True
+jboss,discussion,3526,3526,0,True
+jira,creation,4428,4428,0,True
+jira,due,4428,4428,0,True
+jira,discussion,4428,4428,0,True
+moodle,creation,17004,17004,0,True
+moodle,due,17004,17004,0,True
+moodle,discussion,17004,17004,0,True
+mulesoft,creation,8269,8269,0,True
+mulesoft,due,8269,8269,0,True
+mulesoft,discussion,8269,8269,0,True
+wso2,creation,5229,5229,0,True
+wso2,due,5229,5229,0,True
+wso2,discussion,5229,5229,0,True
